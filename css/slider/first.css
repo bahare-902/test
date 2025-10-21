@@ -1,0 +1,324 @@
+.swiper {
+  width: 100%;
+  height: 100%;
+}
+
+.swiper-slide {
+  text-align: center;
+  font-size: 18px;
+  background: #444;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.swiper-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+main > div.slider-auto {
+  width: 100%;
+  height: 610px;
+  position: relative;
+}
+
+main > div.slider-auto div.box {
+  width: 400px;
+  height: 220px;
+  position: absolute;
+  top: 200px;
+  left: 100px;
+  text-align: left;
+}
+
+main > div.slider-auto div.box > p {
+  font-family: regular;
+  font-size: 23px;
+  letter-spacing: 1.5px;
+  font-weight: 600;
+  padding-top: 20px;
+  word-spacing: 3px;
+}
+main > div.slider-auto div.box > h1 {
+  font-family: regular;
+  color: rgb(59, 107, 203);
+  font-size: 45px;
+  padding-top: 20px;
+  word-spacing: 3px;
+}
+
+main > div.slider-auto div.box > button {
+  width: 173px;
+  height: 43px;
+  background-color: rgb(18, 18, 18);
+  border-radius: 35px;
+  color: white;
+  font-size: 15.7px;
+  line-height: 43px;
+  border: 1px solid rgb(18, 18, 18);
+  letter-spacing: 1px;
+  margin-top: 20px;
+  padding-left: 18px;
+  transition: 350ms;
+  cursor: pointer;
+}
+
+main > div.slider-auto div.box > button:hover {
+  padding-left: 0px;
+}
+main > div.slider-auto div.box > button > i {
+  font-size: 19px;
+  line-height: 43px;
+  opacity: 0;
+  transition: 350ms;
+}
+main > div.slider-auto div.box > button:hover > i {
+  opacity: 1;
+}
+
+main > div.slider-auto div.box01 {
+  width: 550px;
+  height: 220px;
+  position: absolute;
+  top: 205px;
+  left: 85px;
+  text-align: left;
+}
+
+main > div.slider-auto div.box01 > p {
+  font-family: regular;
+  font-size: 23px;
+  letter-spacing: 1.5px;
+  font-weight: 600;
+  word-spacing: 3px;
+  color: rgb(226, 149, 54);
+}
+
+main > div.slider-auto div.box01 > h1 {
+  font-family: regular;
+  font-size: 37px;
+  padding-top: 13px;
+  word-spacing: 3px;
+}
+
+main > div.slider-auto div.box01 > p.l {
+  font-family: regular;
+  font-size: 17px;
+  color: black;
+  padding-top: 17px;
+  font-weight: 100;
+  word-spacing: 1px;
+}
+
+main > div.slider-auto div.box01 > button {
+  width: 150px;
+  height: 46px;
+  background-color: rgb(18, 18, 18);
+  border-radius: 35px;
+  color: white;
+  font-size: 15px;
+  line-height: 46px;
+  border: 1px solid rgb(18, 18, 18);
+  letter-spacing: 1px;
+  margin-top: 30px;
+  padding-left: 18px;
+  transition: 350ms;
+  cursor: pointer;
+}
+
+main > div.slider-auto div.box01 > button:hover {
+  padding-left: 0px;
+}
+
+main > div.slider-auto div.box01 > button > i {
+  font-size: 19px;
+  line-height: 43px;
+  opacity: 0;
+  transition: 350ms;
+}
+
+main > div.slider-auto div.box01 > button:hover > i {
+  opacity: 1;
+}
+
+main > div.slider-auto div.box02 {
+  width: 800px;
+  height: 220px;
+  position: absolute;
+  top: 205px;
+  left: 85px;
+  text-align: left;
+}
+
+main > div.slider-auto div.box02 > p {
+  font-family: regular;
+  font-size: 23px;
+  letter-spacing: 1.5px;
+  font-weight: 600;
+  word-spacing: 3px;
+  color: rgb(226, 149, 54);
+}
+
+main > div.slider-auto div.box02 > h1 {
+  font-family: regular;
+  font-size: 33.5px;
+  padding-top: 13px;
+  word-spacing: 3px;
+}
+
+main > div.slider-auto div.box02 > p.l {
+  font-family: regular;
+  font-size: 17px;
+  color: black;
+  padding-top: 17px;
+  font-weight: 600;
+  word-spacing: 1px;
+}
+
+main > div.slider-auto div.box02 > button {
+  width: 150px;
+  height: 48px;
+  background-color: rgb(255, 116, 23);
+  border-radius: 35px;
+  color: white;
+  font-size: 15px;
+  line-height: 48px;
+  border: 1px solid rgb(255, 116, 23);
+  letter-spacing: 1px;
+  margin-top: 30px;
+  padding-left: 18px;
+  transition: 350ms;
+  cursor: pointer;
+}
+
+main > div.slider-auto div.box02 > button:hover {
+  padding-left: 0px;
+}
+
+main > div.slider-auto div.box02 > button > i {
+  font-size: 19px;
+  line-height: 43px;
+  opacity: 0;
+  transition: 350ms;
+}
+
+main > div.slider-auto div.box02 > button:hover > i {
+  opacity: 1;
+}
+
+main > div.slider-auto div.box03 {
+  width: 450px;
+  height: 220px;
+  position: absolute;
+  top: 205px;
+  left: 85px;
+  text-align: left;
+}
+
+main > div.slider-auto div.box03 > p {
+  font-family: regular;
+  font-size: 23px;
+  letter-spacing: 1.5px;
+  font-weight: 600;
+  word-spacing: 3px;
+  color: rgb(207, 31, 31);
+}
+
+main > div.slider-auto div.box03 > h1 {
+  font-family: regular;
+  font-size: 36px;
+  padding-top: 13px;
+  word-spacing: 3px;
+  letter-spacing: 1.3px;
+}
+
+main > div.slider-auto div.box03 > p.l {
+  font-family: regular;
+  font-size: 17px;
+  color: black;
+  padding-top: 17px;
+  font-weight: 100;
+  word-spacing: 1px;
+}
+
+main > div.slider-auto div.box03 > button {
+  width: 150px;
+  height: 48px;
+  background-color: rgb(0, 0, 0);
+  border-radius: 35px;
+  color: white;
+  font-size: 15px;
+  line-height: 48px;
+  border: 1px solid rgb(0, 0, 0);
+  letter-spacing: 1px;
+  margin-top: 30px;
+  padding-left: 18px;
+  transition: 350ms;
+  cursor: pointer;
+}
+
+main > div.slider-auto div.box03 > button:hover {
+  padding-left: 0px;
+}
+
+main > div.slider-auto div.box03 > button > i {
+  font-size: 19px;
+  line-height: 43px;
+  opacity: 0;
+  transition: 350ms;
+}
+
+main > div.slider-auto div.box03 > button:hover > i {
+  opacity: 1;
+}
+
+main > div.slider-auto div.swiper-button-next {
+  background-color: rgba(169, 169, 169, 0.463);
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  position: absolute;
+  top: 325px;
+  right: 30px;
+  cursor: pointer;
+}
+main > div.slider-auto div.swiper-button-next:hover {
+  background-color: rgb(232, 110, 10);
+}
+main > div.slider-auto div.swiper-button-next::after {
+  font-size: 14px;
+  color: white;
+  font-weight: 600;
+}
+
+main > div.slider-auto div.swiper-button-prev {
+  background-color: rgba(169, 169, 169, 0.463);
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  position: absolute;
+  top: 325px;
+  left: 30px;
+  cursor: pointer;
+}
+main > div.slider-auto div.swiper-button-prev:hover {
+  background-color: rgb(232, 110, 10);
+}
+main > div.slider-auto div.swiper-button-prev::after {
+  font-size: 14px;
+  color: white;
+  font-weight: 600;
+}
+main > div.slider-auto div.swiper-pagination {
+  padding-bottom: 30px;
+}
+
+main > div.slider-auto div.swiper-pagination > span {
+  width: 13px;
+  height: 13px;
+  border: 2px solid white;
+  background-color: rgb(232, 110, 10);
+}

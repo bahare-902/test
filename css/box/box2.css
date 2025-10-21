@@ -1,0 +1,73 @@
+main > div.photo {
+  width: 1440px;
+  height: 750px;
+  margin: 150px 40px 0;
+}
+
+main > div.photo > p {
+  font-size: 30px;
+  font-family: regular;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+}
+
+main > div.photo > div.img {
+  width: 345px;
+  height: 480px;
+  display: inline-block;
+  vertical-align: top;
+  margin: 30px 5px 0;
+  border-radius: 20px;
+  position: relative;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+main > div.photo > div.img > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 500ms;
+  border-radius: 20px;
+}
+
+main > div.photo > div.img > img:hover {
+  transform: scale(1.2);
+}
+
+main > div.photo > div.img > p {
+  font-size: 19px;
+  font-family: regular;
+  color: white;
+  position: absolute;
+  top: 425px;
+  left: 10px;
+  font-weight: 600;
+  margin-left: 20px;
+}
+main > div.photo > div.img > i {
+  position: absolute;
+  top: 425px;
+  right: 30px;
+  font-size: 23px;
+  color: white;
+}
+
+main > div.title {
+  width: 600px;
+  height: 120px;
+  margin: -70px 40px 0;
+}
+
+main > div.title > h1 {
+  font-size: 30px;
+  font-family: regular;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+}
+
+main > div.title > p {
+  font-size: 18px;
+  font-family: regular;
+  color: rgb(99, 99, 99);
+}

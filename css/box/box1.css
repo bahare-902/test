@@ -1,0 +1,135 @@
+main > div.pic {
+  width: 100%;
+  height: 700px;
+  margin-top: 80px;
+  position: relative;
+}
+
+main > div.pic > p {
+  font-family: regular;
+  font-size: 30px;
+  margin-left: 40px;
+  font-weight: 600;
+}
+
+main > div.pic > img {
+  margin: 30px 40px 0;
+  border-radius: 20px;
+}
+
+main > div.pic > div.p-l {
+  width: 420px;
+  height: 300px;
+  position: absolute;
+  top: 250px;
+  left: 100px;
+}
+
+main > div.pic > div.p-l > p {
+  font-size: 19px;
+  font-family: regular;
+  color: rgb(65, 65, 65);
+}
+
+main > div.pic > div.p-l > h1 {
+  font-size: 30px;
+  font-family: regular;
+  margin-top: 10px;
+  word-spacing: 3px;
+  letter-spacing: 1px;
+}
+
+main > div.pic > div.p-l > button {
+  width: 140px;
+  height: 43px;
+  border-radius: 25px;
+  background-color: white;
+  color: black;
+  font-family: regular;
+  font-size: 14px;
+  margin-top: 20px;
+  border: 1px solid white;
+  letter-spacing: 0.5px;
+  transition: 350ms;
+  cursor: pointer;
+}
+
+main > div.pic > div.p-l > button:hover {
+  background-color: rgb(255, 165, 0);
+  border: 1px solid orange;
+}
+
+main > div.pic > div.p-l > button.s {
+  width: 120px;
+  height: 43px;
+  border-radius: 25px;
+  background-color: black;
+  color: white;
+  font-family: regular;
+  font-size: 14px;
+  margin-top: 20px;
+  border: 1px solid rgb(0, 0, 0);
+  letter-spacing: 0.5px;
+  margin-left: 15px;
+  transition: 350ms;
+  cursor: pointer;
+}
+
+main > div.pic > div.p-l > button.s:hover {
+  background-color: rgb(255, 165, 0);
+  border: 1px solid orange;
+}
+
+main > div.picturs {
+  width: 1440px;
+  height: 700px;
+  margin: 0 40px;
+}
+
+main > div.picturs > div.pc {
+  width: 460px;
+  height: 670px;
+  display: inline-block;
+  vertical-align: top;
+  background-color: #f9f9f9;
+  margin: 20px 8px 0;
+  border-radius: 20px;
+  text-align: center;
+}
+
+main > div.picturs > div.pc > div.pl {
+  width: 300px;
+  height: 180px;
+  margin: 5px auto 0;
+  text-align: center;
+}
+
+main > div.picturs > div.pc > div.pl > p.l {
+  font-size: 17px;
+  font-family: regular;
+  margin-top: 40px;
+  color: black;
+}
+
+main > div.picturs > div.pc > div.pl > h1 {
+  font-size: 25px;
+  font-family: regular;
+  padding-top: 10px;
+}
+
+main > div.picturs > div.pc > div.pl > p {
+  font-size: 15px;
+  font-family: regular;
+  color: rgb(244, 138, 0);
+  padding-top: 10px;
+}
+
+main > div.picturs > div.pc > img {
+  width:75%;
+  transition: 350ms;
+  padding-top: 20px;
+}
+
+main > div.picturs > div.pc > img:hover{
+    transform: scale(1.2);
+}

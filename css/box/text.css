@@ -1,0 +1,49 @@
+main > div.tx {
+  width: 1440px;
+  height: 300px;
+  margin: 110px 40px 0;
+  text-align: center;
+}
+
+main > div.tx > div {
+  width: 470px;
+  display: inline-block;
+  vertical-align: top;
+  margin: 75px 0px 0;
+  border-right: 1px solid rgb(184, 184, 184);
+}
+
+main > div.tx > div:nth-last-of-type(1) {
+  border-right: 0;
+  margin: 81px 0;
+}
+main > div.tx > div:nth-last-of-type(2) {
+  margin: 85px 0;
+}
+
+main > div.tx > div > img {
+  width: 60px;
+}
+main > div.tx > div > h1 {
+  font-family: regular;
+  margin-top: 8px;
+  font-size: 27px;
+}
+main > div.tx > div > p {
+  font-family: regular;
+  margin-top: 8px;
+  font-size: 18px;
+  letter-spacing: 0.5px;
+}
+
+main > div.title {
+  width: 550px;
+  height: 130px;
+  margin: 70px 40px 0px;
+}
+
+main > div.title > p {
+  font-family: regular;
+  font-size: 19px;
+  color: rgb(107, 107, 107);
+}

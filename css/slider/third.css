@@ -1,0 +1,84 @@
+.swiper {
+  width: 100%;
+  height: 100%;
+}
+
+.swiper-slide {
+  text-align: center;
+  font-size: 18px;
+  background: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@media (max-width: 760px) {
+  .swiper-button-next {
+    right: 20px;
+    transform: rotate(90deg);
+  }
+
+  .swiper-button-prev {
+    left: 20px;
+    transform: rotate(90deg);
+  }
+}
+
+main > div.blog {
+  width: 100%;
+  height: 400px;
+  overflow: hidden;
+}
+
+main > div.blog div.box {
+  width: 840px;
+  height: 400px;
+  background: linear-gradient(to top, #949494, #ffffff);
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 0 20px;
+}
+
+main > div.blog div.box > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+main > div.blog div.swiper-button-next {
+  background-color: rgba(169, 169, 169, 0.463);
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  right: 0px;
+  cursor: pointer;
+}
+main > div.blog div.swiper-button-next:hover {
+  background-color: rgb(232, 110, 10);
+}
+main > div.blog div.swiper-button-next::after {
+  font-size: 14px;
+  color: white;
+  font-weight: 600;
+}
+
+main > div.blog div.swiper-button-prev {
+  background-color: rgba(169, 169, 169, 0.463);
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  left: 0px;
+  cursor: pointer;
+}
+main > div.blog div.swiper-button-prev:hover {
+  background-color: rgb(232, 110, 10);
+}
+main > div.blog div.swiper-button-prev::after {
+  font-size: 14px;
+  color: white;
+  font-weight: 600;
+}

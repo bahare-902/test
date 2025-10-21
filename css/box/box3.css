@@ -1,0 +1,59 @@
+main > div.text {
+  width: auto;
+  height: auto;
+  margin: 85px auto 0;
+  text-align: center;
+}
+
+main > div.text > h1 {
+  font-family: regular;
+  font-size: 30px;
+  letter-spacing: 1px;
+  word-spacing: 1.5px;
+}
+
+main > div.text > p {
+  font-family: regular;
+  font-size: 16.5px;
+  letter-spacing: 1px;
+  word-spacing: 0.5px;
+  color: rgb(123, 123, 123);
+  margin-top: 20px;
+}
+
+main > div.image {
+  width: 1440px;
+  height: 500px;
+  margin: 50px 40px 0;
+  position: relative;
+}
+
+main > div.image > div.box {
+  width: 456px;
+  height: 100%;
+  margin: 0 8px;
+  display: inline-block;
+  vertical-align: top;
+  border-radius: 20px;
+  background-color: rgb(255, 153, 174);
+  overflow: hidden;
+  position: relative;
+}
+
+main > div.image > div.box > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+main > div.image > div.box > p {
+  position: absolute;
+  top: 85%;
+  left: 25px;
+  font-size: 20px;
+  font-weight: 600;
+  font-family: regular;
+  color: white;
+  padding: 0 5px;
+  letter-spacing: 1px;
+}

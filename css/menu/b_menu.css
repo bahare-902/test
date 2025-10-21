@@ -1,0 +1,100 @@
+main {
+  width: 100%;
+
+  div.b-menu {
+    width: 100%;
+    height: 43px;
+    background-color: black;
+    padding: 0px 40px;
+
+    div.icon-1 {
+      width: auto;
+      height: 24px;
+      display: inline-block;
+      vertical-align: top;
+      margin-right: 200px;
+      margin-top: 9.5px;
+
+      img {
+        width: 20px;
+        display: inline-block;
+        vertical-align: top;
+      }
+
+      p {
+        display: inline-block;
+        vertical-align: top;
+        font-family: regular;
+        color: white;
+        letter-spacing: 0.6px;
+        font-size: 15px;
+      }
+    }
+
+    div.icon-2 {
+      width: auto;
+      height: 24px;
+      display: inline-block;
+      vertical-align: top;
+      margin-right: 200px;
+      margin-top: 9.5px;
+
+      img {
+        width: 20px;
+      }
+
+      p {
+        display: inline-block;
+        vertical-align: top;
+        font-family: regular;
+        color: white;
+        letter-spacing: 0.6px;
+        font-size: 15px;
+      }
+    }
+
+    div.icon-3 {
+      width: auto;
+      height: 24px;
+      display: inline-block;
+      vertical-align: top;
+      margin-right: 200px;
+      margin-top: 9.5px;
+
+      img {
+        width: 20px;
+      }
+
+      p {
+        display: inline-block;
+        vertical-align: top;
+        font-family: regular;
+        color: white;
+        letter-spacing: 0.6px;
+        font-size: 15px;
+      }
+    }
+
+    div.icon-4 {
+      width: auto;
+      height: 24px;
+      display: inline-block;
+      vertical-align: top;
+      
+      margin-top: 9.5px;
+
+      img {
+        width: 20px;
+      }
+
+      p {
+        display: inline-block;
+        vertical-align: top;
+        font-family: regular;
+        color: white;
+        letter-spacing: 0.6px;
+        font-size: 15px;
+      }
+    }
+  }
+}

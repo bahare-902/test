@@ -1,0 +1,297 @@
+main > footer {
+  width: 100%;
+  height: 900px;
+  background-color: black;
+  border-radius: 190px 190px 0 0;
+  margin-top: 150px;
+  position: relative;
+}
+
+main > footer > div.title {
+  width: 1440px;
+  height: 275px;
+  margin: 0 auto;
+  text-align: center;
+  border-bottom: 1px solid rgba(165, 165, 165, 0.653);
+}
+
+main > footer > div.title > h1 {
+  padding: 60px 0 20px;
+  font-family: regular;
+  font-size: 30px;
+  color: white;
+}
+
+main > footer > div.title > h3 {
+  padding: 0px 0 20px;
+  font-family: regular;
+  font-size: 18px;
+  color: white;
+  letter-spacing: 1px;
+  font-weight: 100;
+}
+
+main > footer > div.title > div.search {
+  padding: 0px 15px 20px;
+  font-family: regular;
+  font-size: 16px;
+  width: 500px;
+  height: 43px;
+  border-radius: 21.5px;
+  background-color: white;
+  color: rgb(102, 102, 102);
+  margin: 0 auto;
+  text-align: left;
+  display: inline-block;
+  vertical-align: top;
+  line-height: 43px;
+  position: relative;
+  letter-spacing: 0.5px;
+}
+
+main > footer > div.title > div.search > div {
+  width: 80px;
+  height: 43px;
+  background-color: darkorange;
+  text-align: center;
+  color: white;
+  letter-spacing: 0.5px;
+  border-radius: 0 21.5px 21.5px 0;
+  position: absolute;
+  top: 0px;
+  right: 0px;
+  cursor: pointer;
+}
+
+main > footer > div.title > p {
+  font-size: 15px;
+  font-family: regular;
+  margin-top: 20px;
+  position: relative;
+  color: white;
+}
+
+main > footer > div.title > p > button {
+  width: 20px;
+  height: 20px;
+  border: 1px solid rgb(189, 189, 189);
+  border-radius: 5px;
+  position: absolute;
+  top: 0;
+  left: 505px;
+  background-color: transparent;
+}
+
+main > footer > div.title > p:hover > button {
+  background-color: rgb(189, 189, 189);
+}
+
+main > footer > div.footer {
+  width: 1440px;
+  height: 500px;
+  margin: 0 auto;
+  border-bottom: 1px solid rgba(165, 165, 165, 0.653);
+}
+
+main > footer > div.footer > div.column {
+  width: 230px;
+  margin-top: 50px;
+  display: inline-block;
+  vertical-align: top;
+  margin-right: 50px;
+}
+
+main > footer > div.footer > div.column > h3 {
+  font-family: regular;
+  font-size: 18px;
+  padding-bottom: 20px;
+  color: white;
+}
+
+main > footer > div.footer > div.column > ul {
+  width: 100%;
+  height: 100%;
+}
+
+main > footer > div.footer > div.column > ul > li {
+  width: 100%;
+  height: 45px;
+  margin-bottom: 5px;
+}
+main > footer > div.footer > div.column > ul > li > a {
+  font-family: regular;
+  font-size: 17px;
+  line-height: 45px;
+  color: rgb(178, 178, 178);
+  transition: 350ms;
+}
+
+main > footer > div.footer > div.column > ul > li > a:hover {
+  color: whitesmoke;
+}
+
+main > footer > div.footer > div.column > ol {
+  width: 100%;
+  height: 100%;
+}
+
+main > footer > div.footer > div.column > ol > li {
+  display: inline-block;
+  vertical-align: top;
+}
+
+main > footer > div.footer > div.column > ol > li > div {
+  width: 37px;
+  height: 37px;
+  border-radius: 50%;
+  background-color: white;
+  text-align: center;
+  cursor: pointer;
+  margin: 0 10px 20px 0;
+}
+
+main > footer > div.footer > div.column > ol > li > div > i {
+  font-size: 23px;
+  line-height: 37px;
+}
+
+main > footer > div.footer > div.column > img {
+  width: 170px;
+  margin-bottom: 5px;
+  cursor: pointer;
+}
+
+main > footer > div.p {
+  font-family: regular;
+  width: 250px;
+  color: rgba(117, 117, 117, 0.813);
+  font-size: 15px;
+  display: inline-block;
+  vertical-align: top;
+  margin: 30px 40px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+main > footer > div.p > p {
+  display: inline-block;
+  vertical-align: top;
+  transition: 350ms;
+  cursor: pointer;
+}
+
+main > footer > div.p > p:hover {
+  color: white;
+}
+
+main > footer > div.flag {
+  width: 225px;
+  position: absolute;
+  top: 800px;
+  right: 40px;
+  display: inline-block;
+  vertical-align: top;
+  font-family: regular;
+  color: white;
+  direction: rtl;
+  cursor: pointer;
+}
+
+main > footer > div.flag > img {
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  position: absolute;
+  top: -2.5px;
+  left: 30px;
+  cursor: pointer;
+}
+
+main > footer > div.photo {
+  position: absolute;
+  top: 837px;
+  right: 40px;
+}
+
+main > footer > div.photo > img.all {
+  width: 386px;
+}
+
+main > footer > div.photo > img {
+  width: 46px;
+}
+
+main > div.up {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background-color: rgba(169, 169, 169, 0.584);
+  position: fixed;
+  top: 82%;
+  right: 17px;
+  text-align: center;
+  z-index: 1;
+}
+
+main > div.up:hover {
+  background-color: darkorange;
+}
+
+main > div.up > a > i {
+  font-size: 32px;
+  line-height: 52px;
+  color: white;
+}
+
+main > div.chat {
+  width: 210px;
+  height: 60px;
+  font-family: regular;
+  font-size: 15px;
+  position: fixed;
+  top: 87%;
+  right: 20px;
+  z-index: 2;
+  line-height: 60px;
+}
+
+main > div.chat > div {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background-color: rgb(120, 223, 255);
+  text-align: center;
+  display: inline-block;
+  vertical-align: top;
+  cursor: pointer;
+}
+
+main > div.chat > div:hover {
+  transform: scale(1.1);
+}
+
+main > div.chat > div > i {
+  font-size: 25px;
+  line-height: 58px;
+  color: rgb(56, 56, 150);
+}
+
+main > div.chat > div.sms {
+  width: 140px;
+  height: 42px;
+  background-color: white;
+  border-radius: 8px;
+  margin-top: 8px;
+  margin-right: 3px;
+}
+
+main > div.chat > div.sms > p {
+  line-height: 45px;
+  display: inline-block;
+  vertical-align: top;
+}
+
+main > div.chat > div.sms > i {
+  color: yellow;
+  line-height: 40px;
+}
